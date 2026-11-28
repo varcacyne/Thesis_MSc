@@ -1,0 +1,11 @@
+experiment,players,arm,games,win_rate,mean_rank,mean_margin,chance
+scaling,3,flat,600,0.85,1.182,10.04,0.3333
+scaling,3,hrl,600,0.485,1.72,-0.09,0.3333
+scaling,4,flat,600,0.515,1.822,0.13,0.25
+scaling,4,hrl,600,0.2433,2.573,-7.29,0.25
+scaling,5,flat,600,0.4717,2.065,-0.94,0.2
+scaling,5,hrl,600,0.2183,3.002,-7.83,0.2
+scaling,6,flat,600,0.39,2.607,-3.9,0.1667
+scaling,6,hrl,600,0.1767,3.662,-10.45,0.1667
+scaling,7,flat,600,0.3017,3.325,-6.83,0.1429
+scaling,7,hrl,600,0.1617,4.127,-11.61,0.1429

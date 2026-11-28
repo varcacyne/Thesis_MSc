@@ -1,0 +1,12 @@
+policy,metric,mean,ci_low,ci_high
+sb3:runs/flat_conv_seed1/best_model.zip,win_rate,0.8433333333333334,0.8,0.8833333333333333
+sb3:runs/flat_conv_seed1/best_model.zip,mean_rank,1.2133333333333334,1.1533333333333333,1.2766666666666666
+sb3:runs/flat_conv_seed1/best_model.zip,mean_score,57.516666666666666,56.64325,58.38333333333333
+sb3:runs/flat_conv_seed1/best_model.zip,mean_margin,9.263333333333334,8.113333333333333,10.376666666666667
+sb3:runs/flat_conv_seed1/best_model.zip,score_military,13.67,13.11,14.23
+sb3:runs/flat_conv_seed1/best_model.zip,score_treasury,5.84,5.503333333333333,6.183333333333334
+sb3:runs/flat_conv_seed1/best_model.zip,score_wonders,7.636666666666667,7.033333333333333,8.27
+sb3:runs/flat_conv_seed1/best_model.zip,score_civilian,14.573333333333334,13.883333333333333,15.27675
+sb3:runs/flat_conv_seed1/best_model.zip,score_commercial,3.4633333333333334,3.1466666666666665,3.78
+sb3:runs/flat_conv_seed1/best_model.zip,score_guilds,10.42,9.68,11.176666666666666
+sb3:runs/flat_conv_seed1/best_model.zip,score_science,1.9133333333333333,1.5766666666666667,2.28

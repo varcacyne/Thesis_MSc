@@ -1,0 +1,12 @@
+policy,metric,mean,ci_low,ci_high
+scripted-fixed:MIL,win_rate,0.5333333333333333,0.48,0.59
+scripted-fixed:MIL,mean_rank,1.67,1.5833333333333333,1.7566666666666666
+scripted-fixed:MIL,mean_score,51.45,50.559916666666666,52.343333333333334
+scripted-fixed:MIL,mean_margin,0.30333333333333334,-0.9466666666666667,1.5433333333333332
+scripted-fixed:MIL,score_military,8.77,7.95,9.583333333333334
+scripted-fixed:MIL,score_treasury,3.17,2.93,3.4066666666666667
+scripted-fixed:MIL,score_wonders,2.3266666666666667,2.0166666666666666,2.6433333333333335
+scripted-fixed:MIL,score_civilian,10.57,9.92,11.206666666666667
+scripted-fixed:MIL,score_commercial,0.43,0.31333333333333335,0.5566666666666666
+scripted-fixed:MIL,score_guilds,5.16,4.56,5.773333333333333
+scripted-fixed:MIL,score_science,21.023333333333333,19.969916666666666,22.093416666666666

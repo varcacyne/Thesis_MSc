@@ -1,0 +1,7 @@
+experiment,players,arm,games,win_rate,mean_rank,mean_margin,chance
+head2head,3,flat,600,0.68,1.427,5.2,0.3333
+head2head,3,hrl,600,0.1867,2.243,-10.82,0.3333
+head2head_direct,3,flat_ahead,200,0.695,,,0.5
+head2head,7,flat,600,0.215,3.73,-9.05,0.1429
+head2head,7,hrl,600,0.0817,4.947,-15.52,0.1429
+head2head_direct,7,flat_ahead,200,0.57,,,0.5

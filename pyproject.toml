@@ -1,0 +1,17 @@
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "seven-wonders-engine"
+version = "0.1.0"
+description = "Seven Wonders engine, RL interface and hierarchical agents for the MSc thesis."
+requires-python = ">=3.12"
+
+[project.scripts]
+seven-wonders-cli = "seven_wonders_engine.cli:main"
+
+# Listed explicitly: setuptools' flat-layout auto-discovery otherwise treats
+# runs/ and studies/ as packages and refuses to build.
+[tool.setuptools]
+packages = ["seven_wonders_engine", "seven_wonders_rl", "seven_wonders_eval", "seven_wonders_hrl"]

@@ -1,0 +1,20 @@
+name: seven-wonders
+channels:
+  - conda-forge
+dependencies:
+  - python=3.12
+  - numpy
+  - pip
+  # The RL stack is pinned to the versions recorded in every run_config.json.
+  # torch is installed separately from PyTorch's own CUDA index:
+  #   pip install torch==2.11.0 --index-url https://download.pytorch.org/whl/cu128
+  - pip:
+      - gymnasium==1.3.0
+      - stable-baselines3==2.9.0
+      - sb3-contrib==2.9.0
+      - tensorboard
+      # SB3's progress bar needs both.
+      - tqdm
+      - rich
+      # From PyPI: the conda-forge build failed inside savefig on Windows.
+      - matplotlib

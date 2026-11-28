@@ -1,0 +1,12 @@
+policy,metric,mean,ci_low,ci_high
+scripted-fixed:ECO,win_rate,0.0,0.0,0.0
+scripted-fixed:ECO,mean_rank,3.0,3.0,3.0
+scripted-fixed:ECO,mean_score,16.49,16.26,16.716666666666665
+scripted-fixed:ECO,mean_margin,-34.88666666666666,-35.60008333333333,-34.18991666666667
+scripted-fixed:ECO,score_military,-3.506666666666667,-3.6966666666666668,-3.296666666666667
+scripted-fixed:ECO,score_treasury,19.786666666666665,19.633333333333333,19.94
+scripted-fixed:ECO,score_wonders,0.01,0.0,0.03
+scripted-fixed:ECO,score_civilian,0.013333333333333334,0.0,0.04
+scripted-fixed:ECO,score_commercial,0.0,0.0,0.0
+scripted-fixed:ECO,score_guilds,0.04,0.0,0.12
+scripted-fixed:ECO,score_science,0.14666666666666667,0.09666666666666666,0.20333333333333334

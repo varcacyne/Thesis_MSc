@@ -1,0 +1,12 @@
+policy,metric,mean,ci_low,ci_high
+greedy,win_rate,0.326,0.284,0.368
+greedy,mean_rank,1.998,1.93,2.07
+greedy,mean_score,48.444,47.81395,49.072
+greedy,mean_margin,-4.214,-5.048,-3.3679500000000004
+greedy,score_military,5.654,4.996,6.316
+greedy,score_treasury,4.112,3.88,4.346
+greedy,score_wonders,2.554,2.28,2.84
+greedy,score_civilian,17.336,16.616,18.06
+greedy,score_commercial,2.104,1.908,2.2960499999999993
+greedy,score_guilds,6.21,5.696,6.732
+greedy,score_science,10.474,9.786,11.18

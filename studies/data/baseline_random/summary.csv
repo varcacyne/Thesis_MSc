@@ -1,0 +1,12 @@
+policy,metric,mean,ci_low,ci_high
+random,win_rate,0.002,0.0,0.006
+random,mean_rank,2.984,2.97,2.994
+random,mean_score,25.01,24.413950000000003,25.612
+random,mean_margin,-30.02,-30.804,-29.242
+random,score_military,1.322,0.83,1.828
+random,score_treasury,8.904,8.538,9.26
+random,score_wonders,4.778,4.424,5.138
+random,score_civilian,4.712,4.29195,5.156
+random,score_commercial,0.68,0.568,0.794
+random,score_guilds,2.186,1.876,2.514
+random,score_science,2.428,2.138,2.736

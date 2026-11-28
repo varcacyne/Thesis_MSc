@@ -1,0 +1,12 @@
+policy,metric,mean,ci_low,ci_high
+scripted-uniform,win_rate,0.44666666666666666,0.39,0.5033333333333333
+scripted-uniform,mean_rank,1.82,1.7266666666666666,1.9133333333333333
+scripted-uniform,mean_score,49.17666666666667,48.20333333333333,50.166666666666664
+scripted-uniform,mean_margin,-1.91,-3.193416666666666,-0.6466666666666666
+scripted-uniform,score_military,10.05,9.206666666666667,10.876666666666667
+scripted-uniform,score_treasury,3.2,2.94,3.47
+scripted-uniform,score_wonders,4.823333333333333,4.36,5.29
+scripted-uniform,score_civilian,8.233333333333333,7.586666666666667,8.89
+scripted-uniform,score_commercial,0.5833333333333334,0.45666666666666667,0.7166666666666667
+scripted-uniform,score_guilds,5.04,4.43,5.6433333333333335
+scripted-uniform,score_science,17.246666666666666,16.12,18.41

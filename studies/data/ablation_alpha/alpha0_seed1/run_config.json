@@ -1,0 +1,122 @@
+{
+  "A": {
+    "timestamp_utc": "2026-09-29T18:13:25+00:00",
+    "seed": 1,
+    "timesteps": 10000000,
+    "alpha": 0.0,
+    "normalize_reward": true,
+    "extrinsic_reward": "shaped",
+    "k": 6,
+    "goals": [
+      "MIL",
+      "SCI",
+      "CIV",
+      "ECO",
+      "WON",
+      "GLD"
+    ],
+    "n_envs": 8,
+    "vec_env": "subproc",
+    "torch_threads": 8,
+    "players": 3,
+    "wonders": "random",
+    "device": "cpu",
+    "lr_schedule": "constant",
+    "manager_ent_coef": 0.05,
+    "convergence": {
+      "patience": 3,
+      "window": 60,
+      "min_slope": 0.4
+    },
+    "code_version": {
+      "commit": "e2df635a2774f03ee7d3fd8026dc9a48eb9b4304",
+      "dirty": true
+    },
+    "environment": {
+      "python": "3.12.11",
+      "platform": "Linux-4.18.0-553.144.1.el8_10.x86_64-x86_64-with-glibc2.35",
+      "torch": "2.11.0+cu128",
+      "sb3_contrib": "2.9.0"
+    }
+  },
+  "B": {
+    "timestamp_utc": "2026-09-30T06:05:04+00:00",
+    "seed": 1,
+    "timesteps": 10000000,
+    "alpha": 0.0,
+    "normalize_reward": true,
+    "extrinsic_reward": "shaped",
+    "k": 6,
+    "goals": [
+      "MIL",
+      "SCI",
+      "CIV",
+      "ECO",
+      "WON",
+      "GLD"
+    ],
+    "n_envs": 8,
+    "vec_env": "subproc",
+    "torch_threads": 1,
+    "players": 3,
+    "wonders": "random",
+    "device": "cpu",
+    "lr_schedule": "constant",
+    "manager_ent_coef": 0.05,
+    "convergence": {
+      "patience": 3,
+      "window": 60,
+      "min_slope": 0.4
+    },
+    "code_version": {
+      "commit": "e2df635a2774f03ee7d3fd8026dc9a48eb9b4304",
+      "dirty": true
+    },
+    "environment": {
+      "python": "3.12.11",
+      "platform": "Linux-4.18.0-553.144.1.el8_10.x86_64-x86_64-with-glibc2.35",
+      "torch": "2.11.0+cu128",
+      "sb3_contrib": "2.9.0"
+    }
+  },
+  "C": {
+    "timestamp_utc": "2026-09-30T09:28:12+00:00",
+    "seed": 1,
+    "timesteps": 2000000,
+    "alpha": 0.0,
+    "normalize_reward": true,
+    "extrinsic_reward": "shaped",
+    "k": 6,
+    "goals": [
+      "MIL",
+      "SCI",
+      "CIV",
+      "ECO",
+      "WON",
+      "GLD"
+    ],
+    "n_envs": 8,
+    "vec_env": "subproc",
+    "torch_threads": 1,
+    "players": 3,
+    "wonders": "random",
+    "device": "cpu",
+    "lr_schedule": "constant",
+    "manager_ent_coef": 0.05,
+    "convergence": {
+      "patience": 0,
+      "window": 60,
+      "min_slope": 0.4
+    },
+    "code_version": {
+      "commit": "e2df635a2774f03ee7d3fd8026dc9a48eb9b4304",
+      "dirty": true
+    },
+    "environment": {
+      "python": "3.12.11",
+      "platform": "Linux-4.18.0-553.144.1.el8_10.x86_64-x86_64-with-glibc2.35",
+      "torch": "2.11.0+cu128",
+      "sb3_contrib": "2.9.0"
+    }
+  }
+}

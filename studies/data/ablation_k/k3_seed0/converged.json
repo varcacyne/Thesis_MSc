@@ -1,0 +1,20 @@
+{
+  "A": {
+    "converged_at_env_steps": 2740000,
+    "patience_evals": 3,
+    "window": 60,
+    "min_slope": 0.4,
+    "final_slope_vp_per_1M": -1.196,
+    "eval_freq": 20000,
+    "best_margin": -5.62
+  },
+  "B": {
+    "converged_at_env_steps": 4620016,
+    "patience_evals": 3,
+    "window": 60,
+    "min_slope": 0.4,
+    "final_slope_vp_per_1M": -0.422,
+    "eval_freq": 20000,
+    "best_margin": 2.7
+  }
+}

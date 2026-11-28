@@ -1,0 +1,12 @@
+policy,metric,mean,ci_low,ci_high
+scripted-fixed:GLD,win_rate,0.44,0.38666666666666666,0.49666666666666665
+scripted-fixed:GLD,mean_rank,1.8266666666666667,1.7333333333333334,1.9233333333333333
+scripted-fixed:GLD,mean_score,48.61,47.67666666666667,49.57008333333333
+scripted-fixed:GLD,mean_margin,-1.66,-2.8433333333333333,-0.4765833333333346
+scripted-fixed:GLD,score_military,11.573333333333334,10.81325,12.31
+scripted-fixed:GLD,score_treasury,3.2733333333333334,3.0166666666666666,3.5366666666666666
+scripted-fixed:GLD,score_wonders,5.01,4.58,5.456666666666667
+scripted-fixed:GLD,score_civilian,10.49,9.773333333333333,11.22
+scripted-fixed:GLD,score_commercial,0.96,0.7832500000000008,1.15
+scripted-fixed:GLD,score_guilds,5.93,5.3,6.5633333333333335
+scripted-fixed:GLD,score_science,11.373333333333333,10.466583333333334,12.346666666666666

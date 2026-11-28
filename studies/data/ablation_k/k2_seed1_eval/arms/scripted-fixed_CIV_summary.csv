@@ -1,0 +1,12 @@
+policy,metric,mean,ci_low,ci_high
+scripted-fixed:CIV,win_rate,0.54,0.48333333333333334,0.5966666666666667
+scripted-fixed:CIV,mean_rank,1.6366666666666667,1.55,1.7233333333333334
+scripted-fixed:CIV,mean_score,52.193333333333335,51.21,53.18
+scripted-fixed:CIV,mean_margin,1.5566666666666666,0.3233333333333333,2.796749999999999
+scripted-fixed:CIV,score_military,11.34,10.566666666666666,12.1
+scripted-fixed:CIV,score_treasury,2.7533333333333334,2.526666666666667,2.99
+scripted-fixed:CIV,score_wonders,2.776666666666667,2.4766666666666666,3.0833333333333335
+scripted-fixed:CIV,score_civilian,9.25,8.58,9.933333333333334
+scripted-fixed:CIV,score_commercial,0.54,0.42333333333333334,0.6666666666666666
+scripted-fixed:CIV,score_guilds,6.1033333333333335,5.47,6.743333333333333
+scripted-fixed:CIV,score_science,19.43,18.276666666666667,20.64
